@@ -1,0 +1,39 @@
+{
+  "dataset": "ksdd2_ee",
+  "input_hw": [
+    640,
+    256
+  ],
+  "f4_shape": [
+    1,
+    128,
+    80,
+    32
+  ],
+  "preds_shape": [
+    1,
+    300,
+    6
+  ],
+  "f4_transfer_kb_fp16": 640.0,
+  "pytorch_split_max_diff": 0.0,
+  "ours_m4": {
+    "tau_alpha_1pct": 0.00271,
+    "ok_exit_pct": 88.81,
+    "def_exit_pct": 5.45,
+    "stage1_onnx": "m4_stage1_gate.onnx",
+    "stage2_onnx": "m4_stage2_refine.onnx",
+    "full_onnx": "m4_full_static.onnx"
+  },
+  "cascade_mnv3": {
+    "tau_alpha_1pct": 0.00020894408226013184,
+    "ok_exit_pct": 90.26845637583892,
+    "def_exit_pct": 7.2727272727272725,
+    "stage1_onnx": "mnv3_stage1.onnx",
+    "stage2_onnx": "m0_static.onnx"
+  },
+  "m0_static": {
+    "onnx": "m0_static.onnx"
+  },
+  "calib_npy": "calib_128.npy"
+}

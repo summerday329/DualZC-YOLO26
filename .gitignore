@@ -1,0 +1,42 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets & Outputs (keep repo lightweight)
+datasets/
+result/
+results/
+runs/
+logs/
+wandb/
+*.log
+
+# Model Weights, ONNX & TensorRT Engines (upload via GitHub Releases)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+*.trt
+*.npy
+*.npz
+*.h5
+*.zip
+*.tar.gz
+
+# Audit Reports
+sanitization_audit_report.txt
+audit_for_ai.txt

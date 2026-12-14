@@ -1,0 +1,39 @@
+{
+  "dataset": "severstal_ee",
+  "input_hw": [
+    288,
+    416
+  ],
+  "f4_shape": [
+    1,
+    128,
+    36,
+    52
+  ],
+  "preds_shape": [
+    1,
+    300,
+    6
+  ],
+  "f4_transfer_kb_fp16": 468.0,
+  "pytorch_split_max_diff": 0.0,
+  "ours_m4": {
+    "tau_alpha_1pct": 0.15796,
+    "ok_exit_pct": 76.41,
+    "def_exit_pct": 0.9,
+    "stage1_onnx": "m4_stage1_gate.onnx",
+    "stage2_onnx": "m4_stage2_refine.onnx",
+    "full_onnx": "m4_full_static.onnx"
+  },
+  "cascade_mnv3": {
+    "tau_alpha_1pct": 0.002269744873046875,
+    "ok_exit_pct": 79.28610059491618,
+    "def_exit_pct": 1.0885885885885884,
+    "stage1_onnx": "mnv3_stage1.onnx",
+    "stage2_onnx": "m0_static.onnx"
+  },
+  "m0_static": {
+    "onnx": "m0_static.onnx"
+  },
+  "calib_npy": "calib_128.npy"
+}
