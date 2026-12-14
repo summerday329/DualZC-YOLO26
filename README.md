@@ -60,7 +60,7 @@ If you find this repository helpful in your research, please consider citing our
 
 ```bibtex
 @article{xia2026dualzc,
-  author  = {Xia, Tian and Co-authors},
+  author  = {Xia, Tian and Zhou, Lanju and Quan, Lihong},
   title   = {Dual-Static Zero-Copy Early-Exit Detection for High-Yield Industrial Surface Inspection},
   journal = {Measurement},
   year    = {2026},
