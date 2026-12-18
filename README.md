@@ -62,7 +62,7 @@ If you find this repository helpful in your research, please consider citing our
 @article{xia2026dualzc,
   author  = {Xia, Tian and Zhou, Lanju and Quan, Lihong},
   title   = {Dual-Static Zero-Copy Early-Exit Detection for High-Yield Industrial Surface Inspection},
-  journal = {Measurement},
+  journal = {Under Reviewing},
   year    = {2026},
   note    = {Under review}
 }
